@@ -1,5 +1,7 @@
 # Draft Cadence Lint
 
+> **Live browser demo & full guide (zero upload):** [https://skill.knowhy.net/skills/draft-cadence-desk/](https://skill.knowhy.net/skills/draft-cadence-desk/) · [All 12 Offline Skills](https://skill.knowhy.net/)
+
 A tiny local wording and sentence-length check for English and Simplified Chinese. It shows the original line and column and can flag repeated wording in CI.
 
 ![Example terminal run](preview.png)
